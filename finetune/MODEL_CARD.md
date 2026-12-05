@@ -9,7 +9,7 @@ datasets: [logpai/loghub]
 # LogSage log error classifier (Qwen2.5-1.5B + QLoRA)
 
 LoRA adapter that classifies 1-3 log lines into one of 10 error categories. It powers the `classify_error`
-tool of [LogSage](https://github.com/SarthakTarar/logsage), an AI agent for log root-cause analysis.
+tool of [LogSage](https://github.com/SarthakTarar/Log-Sage), an AI agent for log root-cause analysis.
 
 ## Task
 

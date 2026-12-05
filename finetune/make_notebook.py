@@ -63,7 +63,7 @@ def cells() -> list[dict]:
         **Option B**: leave `REPO_URL` empty and upload `finetune/data/train.jsonl`, `val.jsonl`, `test.jsonl` when asked.
         """),
         code("""
-        REPO_URL = ''  # e.g. 'https://github.com/SarthakTarar/logsage'
+        REPO_URL = ''  # e.g. 'https://github.com/SarthakTarar/Log-Sage'
         import json, os, subprocess
         DATA = '/content/data'
         os.makedirs(DATA, exist_ok=True)
