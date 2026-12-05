@@ -1,0 +1,17 @@
+.git
+.github
+.venv
+.env
+.env.*
+**/__pycache__
+.pytest_cache
+.ruff_cache
+data
+frontend
+finetune/data
+finetune/results
+finetune/*.ipynb
+evals/results
+tests
+*.gguf
+*.pdf

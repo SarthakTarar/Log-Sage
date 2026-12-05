@@ -1,0 +1,22 @@
+[
+  {
+    "when": "2026-11-30T01:43:50+00:00",
+    "consumers": 1,
+    "lines": 20000,
+    "produce_lines_per_sec": 6183.7,
+    "end_to_end_seconds": 40.16,
+    "parsed_lines_per_sec": 498.0,
+    "max_lag": 17500,
+    "log_set": "bench-1c-a29d"
+  },
+  {
+    "when": "2026-11-30T19:41:56+00:00",
+    "consumers": 3,
+    "lines": 20000,
+    "produce_lines_per_sec": 8264.1,
+    "end_to_end_seconds": 11.85,
+    "parsed_lines_per_sec": 1687.9,
+    "max_lag": 16500,
+    "log_set": "bench-3c-6737"
+  }
+]

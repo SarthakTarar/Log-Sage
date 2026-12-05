@@ -1,0 +1,86 @@
+[project]
+name = "logsage"
+version = "0.1.0"
+description = "AI agent that finds the root cause of failures in system logs."
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    # API
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "pydantic>=2.9",
+    "pydantic-settings>=2.6",
+    "python-multipart>=0.0.12",
+    "sse-starlette>=2.1",
+    "httpx>=0.27",
+    "tenacity>=9.0",
+    # Database
+    "psycopg[binary,pool]>=3.2",
+    "pgvector>=0.3",
+    "sqlglot>=25.0",
+    "sqlalchemy>=2.0",
+    "asyncpg>=0.30",
+    "psycopg2-binary>=2.9",
+    # Retrieval
+    "llama-index-core>=0.12",
+    "llama-index-vector-stores-postgres>=0.4",
+    "llama-index-embeddings-huggingface>=0.4",
+    "sentence-transformers>=3.3",
+    "torch>=2.4",
+    # Agent + LLMs
+    "langgraph>=0.2.60",
+    "langgraph-checkpoint-postgres>=2.0",
+    "langchain-core>=0.3",
+    "langchain-google-genai>=2.0",
+    "langchain-groq>=0.2",
+    "langchain-ollama>=0.2",
+    "langchain-huggingface>=0.1",
+    # Cache, tracing, evals
+    "redis>=5.2",
+    "langfuse>=2.50",
+    "ragas>=0.2.6",
+    # Event pipeline
+    "confluent-kafka>=2.6",
+    "pika>=1.3",
+    # Reports
+    "reportlab>=4.2",
+    "jsonref>=1.1.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "pytest-asyncio>=0.24",
+    "ruff>=0.8",
+    "testcontainers[kafka,rabbitmq,postgres]>=4.8",
+    "scikit-learn>=1.5",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+extend-exclude = ["frontend", "finetune/*.ipynb"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "ASYNC"]
+ignore = ["E501", "B008"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+markers = [
+    "integration: needs Docker services (PostgreSQL, Kafka, RabbitMQ) or testcontainers",
+]
+addopts = "-m 'not integration'"

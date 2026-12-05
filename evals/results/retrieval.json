@@ -1,0 +1,1496 @@
+{
+  "n": 42,
+  "variants": {
+    "hybrid (RRF only)": {
+      "metrics": {
+        "recall@5": 0.7238,
+        "precision@5": 0.3762,
+        "hit@5": 0.8571,
+        "mrr": 0.8222,
+        "avg_ms": 1536
+      },
+      "per_question": [
+        {
+          "id": "hdfs-01",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "hdfs:w3"
+          ],
+          "top5": [
+            "hdfs:w3",
+            "hdfs:w48",
+            "hdfs:w88",
+            "hdfs:w47",
+            "hdfs:w61"
+          ]
+        },
+        {
+          "id": "hdfs-02",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "hdfs:w3"
+          ],
+          "top5": [
+            "hdfs:w3",
+            "hdfs:w48",
+            "hdfs:w88",
+            "hdfs:w47",
+            "hdfs:w51"
+          ]
+        },
+        {
+          "id": "hdfs-03",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "hdfs:w4"
+          ],
+          "top5": [
+            "hdfs:w4",
+            "hdfs:w48",
+            "hdfs:w88",
+            "hdfs:w35",
+            "hdfs:w47"
+          ]
+        },
+        {
+          "id": "hdfs-04",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "hdfs:w4"
+          ],
+          "top5": [
+            "hdfs:w4",
+            "hdfs:w48",
+            "hdfs:w88",
+            "hdfs:w35",
+            "hdfs:w47"
+          ]
+        },
+        {
+          "id": "hdfs-05",
+          "recall@5": 1.0,
+          "precision@5": 0.4,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "hdfs:w3",
+            "hdfs:w34"
+          ],
+          "top5": [
+            "hdfs:w34",
+            "hdfs:w67",
+            "hdfs:w3",
+            "hdfs:w18",
+            "hdfs:w16"
+          ]
+        },
+        {
+          "id": "hdfs-06",
+          "recall@5": 1.0,
+          "precision@5": 0.6,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "hdfs:w3",
+            "hdfs:w34",
+            "hdfs:w4"
+          ],
+          "top5": [
+            "hdfs:w4",
+            "hdfs:w34",
+            "hdfs:w3",
+            "hdfs:w19",
+            "hdfs:w16"
+          ]
+        },
+        {
+          "id": "openssh-07",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "openssh:w0"
+          ],
+          "top5": [
+            "openssh:w0",
+            "openssh:w17",
+            "openssh:w16",
+            "openssh:w10",
+            "openssh:w23"
+          ]
+        },
+        {
+          "id": "openssh-08",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "openssh:w0"
+          ],
+          "top5": [
+            "openssh:w0",
+            "openssh:w16",
+            "openssh:w10",
+            "openssh:w17",
+            "openssh:w92"
+          ]
+        },
+        {
+          "id": "openssh-09",
+          "recall@5": 0.0,
+          "precision@5": 0.0,
+          "hit@5": 0.0,
+          "mrr": 0.0,
+          "gold_windows": [
+            "openssh:w1"
+          ],
+          "top5": [
+            "openssh:w22",
+            "openssh:w17",
+            "openssh:w16",
+            "openssh:w92",
+            "openssh:w10"
+          ]
+        },
+        {
+          "id": "openssh-10",
+          "recall@5": 0.0,
+          "precision@5": 0.0,
+          "hit@5": 0.0,
+          "mrr": 0.0,
+          "gold_windows": [
+            "openssh:w0"
+          ],
+          "top5": [
+            "openssh:w33",
+            "openssh:w27",
+            "openssh:w30",
+            "openssh:w28",
+            "openssh:w26"
+          ]
+        },
+        {
+          "id": "openssh-11",
+          "recall@5": 0.0,
+          "precision@5": 0.0,
+          "hit@5": 0.0,
+          "mrr": 0.0,
+          "gold_windows": [
+            "openssh:w7"
+          ],
+          "top5": [
+            "openssh:w30",
+            "openssh:w27",
+            "openssh:w29",
+            "openssh:w33",
+            "openssh:w26"
+          ]
+        },
+        {
+          "id": "openssh-12",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "openssh:w1"
+          ],
+          "top5": [
+            "openssh:w1",
+            "openssh:w69",
+            "openssh:w61",
+            "openssh:w5",
+            "openssh:w27"
+          ]
+        },
+        {
+          "id": "openssh-13",
+          "recall@5": 1.0,
+          "precision@5": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "openssh:w1",
+            "openssh:w2"
+          ],
+          "top5": [
+            "openssh:w2",
+            "openssh:w5",
+            "openssh:w3",
+            "openssh:w4",
+            "openssh:w1"
+          ]
+        },
+        {
+          "id": "openssh-14",
+          "recall@5": 1.0,
+          "precision@5": 0.4,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "openssh:w5",
+            "openssh:w6"
+          ],
+          "top5": [
+            "openssh:w5",
+            "openssh:w6",
+            "openssh:w69",
+            "openssh:w27",
+            "openssh:w2"
+          ]
+        },
+        {
+          "id": "openssh-15",
+          "recall@5": 0.0,
+          "precision@5": 0.0,
+          "hit@5": 0.0,
+          "mrr": 0.0,
+          "gold_windows": [
+            "openssh:w1",
+            "openssh:w14"
+          ],
+          "top5": [
+            "openssh:w68",
+            "openssh:w62",
+            "openssh:w71",
+            "openssh:w65",
+            "openssh:w53"
+          ]
+        },
+        {
+          "id": "apache-16",
+          "recall@5": 0.0,
+          "precision@5": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "apache:w0"
+          ],
+          "top5": [
+            "apache:w15",
+            "apache:w80",
+            "apache:w3",
+            "apache:w31",
+            "apache:w61"
+          ]
+        },
+        {
+          "id": "apache-17",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 0.2,
+          "gold_windows": [
+            "apache:w39"
+          ],
+          "top5": [
+            "apache:w57",
+            "apache:w20",
+            "apache:w77",
+            "apache:w49",
+            "apache:w39"
+          ]
+        },
+        {
+          "id": "apache-18",
+          "recall@5": 0.0,
+          "precision@5": 0.0,
+          "hit@5": 0.0,
+          "mrr": 0.0,
+          "gold_windows": [
+            "apache:w39"
+          ],
+          "top5": [
+            "apache:w20",
+            "apache:w57",
+            "apache:w49",
+            "apache:w72",
+            "apache:w77"
+          ]
+        },
+        {
+          "id": "apache-19",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "apache:w6"
+          ],
+          "top5": [
+            "apache:w6",
+            "apache:w29",
+            "apache:w71",
+            "apache:w40",
+            "apache:w99"
+          ]
+        },
+        {
+          "id": "apache-20",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "apache:w28"
+          ],
+          "top5": [
+            "apache:w28",
+            "apache:w29",
+            "apache:w71",
+            "apache:w40",
+            "apache:w52"
+          ]
+        },
+        {
+          "id": "bgl-21",
+          "recall@5": 1.0,
+          "precision@5": 0.8,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "bgl:w5"
+          ],
+          "top5": [
+            "bgl:w7",
+            "bgl:w6",
+            "bgl:w5",
+            "bgl:w8",
+            "bgl:w60"
+          ]
+        },
+        {
+          "id": "bgl-22",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "bgl:w68"
+          ],
+          "top5": [
+            "bgl:w68",
+            "bgl:w69",
+            "bgl:w70",
+            "bgl:w88",
+            "bgl:w97"
+          ]
+        },
+        {
+          "id": "bgl-23",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "bgl:w68"
+          ],
+          "top5": [
+            "bgl:w68",
+            "bgl:w69",
+            "bgl:w70",
+            "bgl:w88",
+            "bgl:w97"
+          ]
+        },
+        {
+          "id": "bgl-24",
+          "recall@5": 0.0,
+          "precision@5": 0.0,
+          "hit@5": 0.0,
+          "mrr": 0.0,
+          "gold_windows": [
+            "bgl:w18"
+          ],
+          "top5": [
+            "bgl:w62",
+            "bgl:w74",
+            "bgl:w70",
+            "bgl:w75",
+            "bgl:w14"
+          ]
+        },
+        {
+          "id": "bgl-25",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "bgl:w18"
+          ],
+          "top5": [
+            "bgl:w18",
+            "bgl:w75",
+            "bgl:w62",
+            "bgl:w14",
+            "bgl:w69"
+          ]
+        },
+        {
+          "id": "bgl-26",
+          "recall@5": 1.0,
+          "precision@5": 0.6,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "bgl:w8"
+          ],
+          "top5": [
+            "bgl:w10",
+            "bgl:w8",
+            "bgl:w12",
+            "bgl:w11",
+            "bgl:w7"
+          ]
+        },
+        {
+          "id": "bgl-27",
+          "recall@5": 0.8,
+          "precision@5": 0.8,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "bgl:w22",
+            "bgl:w31",
+            "bgl:w60",
+            "bgl:w61"
+          ],
+          "top5": [
+            "bgl:w60",
+            "bgl:w61",
+            "bgl:w31",
+            "bgl:w90",
+            "bgl:w97"
+          ]
+        },
+        {
+          "id": "hadoop-28",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "hadoop:w50"
+          ],
+          "top5": [
+            "hadoop:w50",
+            "hadoop:w51",
+            "hadoop:w36",
+            "hadoop:w42",
+            "hadoop:w37"
+          ]
+        },
+        {
+          "id": "hadoop-29",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "hadoop:w52"
+          ],
+          "top5": [
+            "hadoop:w52",
+            "hadoop:w36",
+            "hadoop:w53",
+            "hadoop:w42",
+            "hadoop:w38"
+          ]
+        },
+        {
+          "id": "hadoop-30",
+          "recall@5": 0.0,
+          "precision@5": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "hadoop:w46",
+            "hadoop:w47"
+          ],
+          "top5": [
+            "hadoop:w67",
+            "hadoop:w60",
+            "hadoop:w74",
+            "hadoop:w61",
+            "hadoop:w55"
+          ]
+        },
+        {
+          "id": "hadoop-31",
+          "recall@5": 0.0,
+          "precision@5": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "hadoop:w42"
+          ],
+          "top5": [
+            "hadoop:w43",
+            "hadoop:w44",
+            "hadoop:w45",
+            "hadoop:w58",
+            "hadoop:w65"
+          ]
+        },
+        {
+          "id": "hadoop-32",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "hadoop:w45"
+          ],
+          "top5": [
+            "hadoop:w45",
+            "hadoop:w55",
+            "hadoop:w65",
+            "hadoop:w9",
+            "hadoop:w86"
+          ]
+        },
+        {
+          "id": "zookeeper-33",
+          "recall@5": 0.6,
+          "precision@5": 0.4,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "zookeeper:w27",
+            "zookeeper:w28",
+            "zookeeper:w29",
+            "zookeeper:w32"
+          ],
+          "top5": [
+            "zookeeper:w28",
+            "zookeeper:w27",
+            "zookeeper:w98",
+            "zookeeper:w30",
+            "zookeeper:w70"
+          ]
+        },
+        {
+          "id": "zookeeper-34",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "zookeeper:w27"
+          ],
+          "top5": [
+            "zookeeper:w27",
+            "zookeeper:w71",
+            "zookeeper:w72",
+            "zookeeper:w65",
+            "zookeeper:w66"
+          ]
+        },
+        {
+          "id": "zookeeper-35",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "zookeeper:w27"
+          ],
+          "top5": [
+            "zookeeper:w27",
+            "zookeeper:w71",
+            "zookeeper:w72",
+            "zookeeper:w65",
+            "zookeeper:w66"
+          ]
+        },
+        {
+          "id": "zookeeper-36",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "zookeeper:w28"
+          ],
+          "top5": [
+            "zookeeper:w28",
+            "zookeeper:w71",
+            "zookeeper:w72",
+            "zookeeper:w27",
+            "zookeeper:w65"
+          ]
+        },
+        {
+          "id": "zookeeper-37",
+          "recall@5": 1.0,
+          "precision@5": 0.4,
+          "hit@5": 1.0,
+          "mrr": 0.3333333333333333,
+          "gold_windows": [
+            "zookeeper:w31",
+            "zookeeper:w71"
+          ],
+          "top5": [
+            "zookeeper:w67",
+            "zookeeper:w98",
+            "zookeeper:w31",
+            "zookeeper:w25",
+            "zookeeper:w71"
+          ]
+        },
+        {
+          "id": "zookeeper-38",
+          "recall@5": 0.0,
+          "precision@5": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "zookeeper:w0",
+            "zookeeper:w1"
+          ],
+          "top5": [
+            "zookeeper:w92",
+            "zookeeper:w48",
+            "zookeeper:w87",
+            "zookeeper:w93",
+            "zookeeper:w58"
+          ]
+        },
+        {
+          "id": "linux-39",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "linux:w0"
+          ],
+          "top5": [
+            "linux:w0",
+            "linux:w10",
+            "linux:w24",
+            "linux:w20",
+            "linux:w94"
+          ]
+        },
+        {
+          "id": "linux-40",
+          "recall@5": 1.0,
+          "precision@5": 0.6,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "linux:w10",
+            "linux:w9"
+          ],
+          "top5": [
+            "linux:w10",
+            "linux:w11",
+            "linux:w9",
+            "linux:w20",
+            "linux:w57"
+          ]
+        },
+        {
+          "id": "linux-41",
+          "recall@5": 0.0,
+          "precision@5": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "linux:w0",
+            "linux:w3",
+            "linux:w6",
+            "linux:w7"
+          ],
+          "top5": [
+            "linux:w47",
+            "linux:w44",
+            "linux:w11",
+            "linux:w18",
+            "linux:w14"
+          ]
+        },
+        {
+          "id": "linux-42",
+          "recall@5": 1.0,
+          "precision@5": 0.8,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "linux:w26",
+            "linux:w27"
+          ],
+          "top5": [
+            "linux:w27",
+            "linux:w28",
+            "linux:w26",
+            "linux:w29",
+            "linux:w9"
+          ]
+        }
+      ]
+    },
+    "hybrid+reranker": {
+      "metrics": {
+        "recall@5": 0.7421,
+        "precision@5": 0.3619,
+        "hit@5": 0.9286,
+        "mrr": 0.7028,
+        "avg_ms": 5895
+      },
+      "per_question": [
+        {
+          "id": "hdfs-01",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 0.2,
+          "gold_windows": [
+            "hdfs:w3"
+          ],
+          "top5": [
+            "hdfs:w5",
+            "hdfs:w17",
+            "hdfs:w35",
+            "hdfs:w56",
+            "hdfs:w3"
+          ]
+        },
+        {
+          "id": "hdfs-02",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 0.2,
+          "gold_windows": [
+            "hdfs:w3"
+          ],
+          "top5": [
+            "hdfs:w16",
+            "hdfs:w5",
+            "hdfs:w17",
+            "hdfs:w30",
+            "hdfs:w3"
+          ]
+        },
+        {
+          "id": "hdfs-03",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "hdfs:w4"
+          ],
+          "top5": [
+            "hdfs:w4",
+            "hdfs:w17",
+            "hdfs:w16",
+            "hdfs:w5",
+            "hdfs:w35"
+          ]
+        },
+        {
+          "id": "hdfs-04",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 0.3333333333333333,
+          "gold_windows": [
+            "hdfs:w4"
+          ],
+          "top5": [
+            "hdfs:w17",
+            "hdfs:w5",
+            "hdfs:w4",
+            "hdfs:w16",
+            "hdfs:w35"
+          ]
+        },
+        {
+          "id": "hdfs-05",
+          "recall@5": 0.5,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "hdfs:w3",
+            "hdfs:w34"
+          ],
+          "top5": [
+            "hdfs:w34",
+            "hdfs:w16",
+            "hdfs:w5",
+            "hdfs:w4",
+            "hdfs:w56"
+          ]
+        },
+        {
+          "id": "hdfs-06",
+          "recall@5": 0.6666666666666666,
+          "precision@5": 0.4,
+          "hit@5": 1.0,
+          "mrr": 0.3333333333333333,
+          "gold_windows": [
+            "hdfs:w3",
+            "hdfs:w34",
+            "hdfs:w4"
+          ],
+          "top5": [
+            "hdfs:w17",
+            "hdfs:w35",
+            "hdfs:w4",
+            "hdfs:w34",
+            "hdfs:w16"
+          ]
+        },
+        {
+          "id": "openssh-07",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "openssh:w0"
+          ],
+          "top5": [
+            "openssh:w0",
+            "openssh:w22",
+            "openssh:w20",
+            "openssh:w99",
+            "openssh:w93"
+          ]
+        },
+        {
+          "id": "openssh-08",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 0.2,
+          "gold_windows": [
+            "openssh:w0"
+          ],
+          "top5": [
+            "openssh:w20",
+            "openssh:w99",
+            "openssh:w21",
+            "openssh:w92",
+            "openssh:w0"
+          ]
+        },
+        {
+          "id": "openssh-09",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "openssh:w1"
+          ],
+          "top5": [
+            "openssh:w1",
+            "openssh:w22",
+            "openssh:w20",
+            "openssh:w93",
+            "openssh:w21"
+          ]
+        },
+        {
+          "id": "openssh-10",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "openssh:w0"
+          ],
+          "top5": [
+            "openssh:w0",
+            "openssh:w30",
+            "openssh:w28",
+            "openssh:w34",
+            "openssh:w29"
+          ]
+        },
+        {
+          "id": "openssh-11",
+          "recall@5": 0.0,
+          "precision@5": 0.0,
+          "hit@5": 0.0,
+          "mrr": 0.0,
+          "gold_windows": [
+            "openssh:w7"
+          ],
+          "top5": [
+            "openssh:w31",
+            "openssh:w26",
+            "openssh:w28",
+            "openssh:w33",
+            "openssh:w34"
+          ]
+        },
+        {
+          "id": "openssh-12",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 0.2,
+          "gold_windows": [
+            "openssh:w1"
+          ],
+          "top5": [
+            "openssh:w92",
+            "openssh:w82",
+            "openssh:w64",
+            "openssh:w28",
+            "openssh:w1"
+          ]
+        },
+        {
+          "id": "openssh-13",
+          "recall@5": 0.6,
+          "precision@5": 0.8,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "openssh:w1",
+            "openssh:w2"
+          ],
+          "top5": [
+            "openssh:w3",
+            "openssh:w5",
+            "openssh:w2",
+            "openssh:w4",
+            "openssh:w92"
+          ]
+        },
+        {
+          "id": "openssh-14",
+          "recall@5": 0.8,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "openssh:w5",
+            "openssh:w6"
+          ],
+          "top5": [
+            "openssh:w6",
+            "openssh:w92",
+            "openssh:w64",
+            "openssh:w85",
+            "openssh:w88"
+          ]
+        },
+        {
+          "id": "openssh-15",
+          "recall@5": 0.0,
+          "precision@5": 0.0,
+          "hit@5": 0.0,
+          "mrr": 0.0,
+          "gold_windows": [
+            "openssh:w1",
+            "openssh:w14"
+          ],
+          "top5": [
+            "openssh:w55",
+            "openssh:w82",
+            "openssh:w3",
+            "openssh:w73",
+            "openssh:w70"
+          ]
+        },
+        {
+          "id": "apache-16",
+          "recall@5": 0.0,
+          "precision@5": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "apache:w0"
+          ],
+          "top5": [
+            "apache:w31",
+            "apache:w61",
+            "apache:w3",
+            "apache:w15",
+            "apache:w80"
+          ]
+        },
+        {
+          "id": "apache-17",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "apache:w39"
+          ],
+          "top5": [
+            "apache:w39",
+            "apache:w37",
+            "apache:w23",
+            "apache:w12",
+            "apache:w27"
+          ]
+        },
+        {
+          "id": "apache-18",
+          "recall@5": 0.0,
+          "precision@5": 0.0,
+          "hit@5": 0.0,
+          "mrr": 0.0,
+          "gold_windows": [
+            "apache:w39"
+          ],
+          "top5": [
+            "apache:w23",
+            "apache:w37",
+            "apache:w12",
+            "apache:w27",
+            "apache:w47"
+          ]
+        },
+        {
+          "id": "apache-19",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "apache:w6"
+          ],
+          "top5": [
+            "apache:w6",
+            "apache:w74",
+            "apache:w52",
+            "apache:w94",
+            "apache:w53"
+          ]
+        },
+        {
+          "id": "apache-20",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "apache:w28"
+          ],
+          "top5": [
+            "apache:w28",
+            "apache:w38",
+            "apache:w52",
+            "apache:w40",
+            "apache:w99"
+          ]
+        },
+        {
+          "id": "bgl-21",
+          "recall@5": 1.0,
+          "precision@5": 0.8,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "bgl:w5"
+          ],
+          "top5": [
+            "bgl:w6",
+            "bgl:w7",
+            "bgl:w12",
+            "bgl:w8",
+            "bgl:w5"
+          ]
+        },
+        {
+          "id": "bgl-22",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 0.2,
+          "gold_windows": [
+            "bgl:w68"
+          ],
+          "top5": [
+            "bgl:w70",
+            "bgl:w97",
+            "bgl:w69",
+            "bgl:w13",
+            "bgl:w68"
+          ]
+        },
+        {
+          "id": "bgl-23",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 0.2,
+          "gold_windows": [
+            "bgl:w68"
+          ],
+          "top5": [
+            "bgl:w70",
+            "bgl:w97",
+            "bgl:w69",
+            "bgl:w98",
+            "bgl:w68"
+          ]
+        },
+        {
+          "id": "bgl-24",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "bgl:w18"
+          ],
+          "top5": [
+            "bgl:w18",
+            "bgl:w74",
+            "bgl:w41",
+            "bgl:w72",
+            "bgl:w76"
+          ]
+        },
+        {
+          "id": "bgl-25",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 0.5,
+          "gold_windows": [
+            "bgl:w18"
+          ],
+          "top5": [
+            "bgl:w21",
+            "bgl:w18",
+            "bgl:w70",
+            "bgl:w1",
+            "bgl:w13"
+          ]
+        },
+        {
+          "id": "bgl-26",
+          "recall@5": 0.0,
+          "precision@5": 0.4,
+          "hit@5": 1.0,
+          "mrr": 0.25,
+          "gold_windows": [
+            "bgl:w8"
+          ],
+          "top5": [
+            "bgl:w12",
+            "bgl:w6",
+            "bgl:w7",
+            "bgl:w9",
+            "bgl:w10"
+          ]
+        },
+        {
+          "id": "bgl-27",
+          "recall@5": 0.8,
+          "precision@5": 0.6,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "bgl:w22",
+            "bgl:w31",
+            "bgl:w60",
+            "bgl:w61"
+          ],
+          "top5": [
+            "bgl:w60",
+            "bgl:w31",
+            "bgl:w61",
+            "bgl:w71",
+            "bgl:w26"
+          ]
+        },
+        {
+          "id": "hadoop-28",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 0.5,
+          "gold_windows": [
+            "hadoop:w50"
+          ],
+          "top5": [
+            "hadoop:w51",
+            "hadoop:w50",
+            "hadoop:w42",
+            "hadoop:w14",
+            "hadoop:w39"
+          ]
+        },
+        {
+          "id": "hadoop-29",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 0.2,
+          "gold_windows": [
+            "hadoop:w52"
+          ],
+          "top5": [
+            "hadoop:w53",
+            "hadoop:w14",
+            "hadoop:w42",
+            "hadoop:w7",
+            "hadoop:w52"
+          ]
+        },
+        {
+          "id": "hadoop-30",
+          "recall@5": 0.0,
+          "precision@5": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "hadoop:w46",
+            "hadoop:w47"
+          ],
+          "top5": [
+            "hadoop:w49",
+            "hadoop:w70",
+            "hadoop:w63",
+            "hadoop:w95",
+            "hadoop:w71"
+          ]
+        },
+        {
+          "id": "hadoop-31",
+          "recall@5": 0.0,
+          "precision@5": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "hadoop:w42"
+          ],
+          "top5": [
+            "hadoop:w45",
+            "hadoop:w48",
+            "hadoop:w94",
+            "hadoop:w87",
+            "hadoop:w72"
+          ]
+        },
+        {
+          "id": "hadoop-32",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "hadoop:w45"
+          ],
+          "top5": [
+            "hadoop:w45",
+            "hadoop:w46",
+            "hadoop:w58",
+            "hadoop:w65",
+            "hadoop:w72"
+          ]
+        },
+        {
+          "id": "zookeeper-33",
+          "recall@5": 0.8,
+          "precision@5": 0.6,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "zookeeper:w27",
+            "zookeeper:w28",
+            "zookeeper:w29",
+            "zookeeper:w32"
+          ],
+          "top5": [
+            "zookeeper:w29",
+            "zookeeper:w28",
+            "zookeeper:w27",
+            "zookeeper:w31",
+            "zookeeper:w30"
+          ]
+        },
+        {
+          "id": "zookeeper-34",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "zookeeper:w27"
+          ],
+          "top5": [
+            "zookeeper:w27",
+            "zookeeper:w71",
+            "zookeeper:w28",
+            "zookeeper:w69",
+            "zookeeper:w66"
+          ]
+        },
+        {
+          "id": "zookeeper-35",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 0.2,
+          "gold_windows": [
+            "zookeeper:w27"
+          ],
+          "top5": [
+            "zookeeper:w71",
+            "zookeeper:w28",
+            "zookeeper:w66",
+            "zookeeper:w69",
+            "zookeeper:w27"
+          ]
+        },
+        {
+          "id": "zookeeper-36",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "zookeeper:w28"
+          ],
+          "top5": [
+            "zookeeper:w28",
+            "zookeeper:w71",
+            "zookeeper:w66",
+            "zookeeper:w69",
+            "zookeeper:w65"
+          ]
+        },
+        {
+          "id": "zookeeper-37",
+          "recall@5": 1.0,
+          "precision@5": 0.4,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "zookeeper:w31",
+            "zookeeper:w71"
+          ],
+          "top5": [
+            "zookeeper:w31",
+            "zookeeper:w71",
+            "zookeeper:w30",
+            "zookeeper:w27",
+            "zookeeper:w66"
+          ]
+        },
+        {
+          "id": "zookeeper-38",
+          "recall@5": 0.0,
+          "precision@5": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "zookeeper:w0",
+            "zookeeper:w1"
+          ],
+          "top5": [
+            "zookeeper:w92",
+            "zookeeper:w88",
+            "zookeeper:w87",
+            "zookeeper:w18",
+            "zookeeper:w6"
+          ]
+        },
+        {
+          "id": "linux-39",
+          "recall@5": 1.0,
+          "precision@5": 0.2,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "linux:w0"
+          ],
+          "top5": [
+            "linux:w0",
+            "linux:w61",
+            "linux:w40",
+            "linux:w64",
+            "linux:w24"
+          ]
+        },
+        {
+          "id": "linux-40",
+          "recall@5": 0.6,
+          "precision@5": 0.4,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "linux:w10",
+            "linux:w9"
+          ],
+          "top5": [
+            "linux:w10",
+            "linux:w11",
+            "linux:w61",
+            "linux:w40",
+            "linux:w0"
+          ]
+        },
+        {
+          "id": "linux-41",
+          "recall@5": 0.4,
+          "precision@5": 1.0,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "linux:w0",
+            "linux:w3",
+            "linux:w6",
+            "linux:w7"
+          ],
+          "top5": [
+            "linux:w3",
+            "linux:w15",
+            "linux:w35",
+            "linux:w25",
+            "linux:w44"
+          ]
+        },
+        {
+          "id": "linux-42",
+          "recall@5": 1.0,
+          "precision@5": 0.8,
+          "hit@5": 1.0,
+          "mrr": 1.0,
+          "gold_windows": [
+            "linux:w26",
+            "linux:w27"
+          ],
+          "top5": [
+            "linux:w28",
+            "linux:w27",
+            "linux:w29",
+            "linux:w26",
+            "linux:w65"
+          ]
+        }
+      ]
+    }
+  },
+  "when": "2026-12-01T05:23:36+00:00"
+}

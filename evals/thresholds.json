@@ -1,0 +1,14 @@
+{
+  "_comment": "CI fails if a metric on the 10-question eval subset drops below these. Each sits a margin under the measured value (evals/results/retrieval.json, evals/results/gate.json) because 10 LLM-judged questions vary run to run. Faithfulness is calibrated for the Groq gpt-oss-120b judge (measured 0.58-0.60); it is stricter than the Gemini judge (0.75 on the same setup).",
+  "retrieval": {
+    "recall@5": 0.55,
+    "hit@5": 0.8
+  },
+  "answers": {
+    "faithfulness": 0.5,
+    "answer_correctness": 0.45,
+    "evidence_hit": 0.8,
+    "category_accuracy": 0.6,
+    "grounded_rate": 0.9
+  }
+}

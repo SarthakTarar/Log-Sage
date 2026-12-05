@@ -1,0 +1,17 @@
+# Serve the fine-tuned classifier with Ollama:
+#   1. Download the .gguf from the Colab notebook (step 14) into this folder as logsage-classifier.Q4_K_M.gguf
+#   2. ollama create logsage-classifier -f finetune/Modelfile
+#   3. set CLASSIFIER_OLLAMA_MODEL=logsage-classifier in .env
+FROM ./logsage-classifier.Q4_K_M.gguf
+
+# Qwen2.5 chat template (the model was fine-tuned on it)
+TEMPLATE """<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+{{ .Prompt }}<|im_end|>
+<|im_start|>assistant
+"""
+PARAMETER temperature 0
+PARAMETER num_predict 8
+PARAMETER stop "<|im_end|>"
+PARAMETER stop "<|endoftext|>"

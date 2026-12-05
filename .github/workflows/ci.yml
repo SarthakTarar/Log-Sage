@@ -1,0 +1,118 @@
+# CI: lint, unit tests, integration tests (real Kafka/RabbitMQ/Postgres via testcontainers), Docker build,
+# and an eval regression gate: the build fails if retrieval recall or answer faithfulness drops below
+# evals/thresholds.json. Free on public repos.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:  # "Run workflow" button: full eval gate on demand
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  UV_VERSION: "0.13.10"
+  PYTHON_VERSION: "3.11"
+
+jobs:
+  lint-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: ${{ env.UV_VERSION }}
+          enable-cache: true
+      - run: uv sync --frozen --python ${{ env.PYTHON_VERSION }}
+      - name: Lint
+        run: uv run ruff check .
+      - name: Unit tests (LLM mocked)
+        run: uv run pytest -q
+
+  integration:
+    runs-on: ubuntu-latest
+    needs: lint-test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: ${{ env.UV_VERSION }}
+          enable-cache: true
+      - run: uv sync --frozen --python ${{ env.PYTHON_VERSION }}
+      - name: Kafka, RabbitMQ and PostgreSQL integration tests (testcontainers)
+        run: uv run pytest -q -m integration tests/integration/test_brokers.py tests/integration/test_database.py
+
+  docker:
+    runs-on: ubuntu-latest
+    needs: lint-test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          push: false
+          tags: logsage-app:ci
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+  eval-gate:
+    runs-on: ubuntu-latest
+    needs: lint-test
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: logsage
+          POSTGRES_PASSWORD: logsage
+          POSTGRES_DB: logsage
+        ports: ["5433:5432"]
+        options: >-
+          --health-cmd "pg_isready -U logsage" --health-interval 5s --health-timeout 3s --health-retries 20
+    env:
+      DATABASE_URL: postgresql://logsage:logsage@localhost:5433/logsage
+      READONLY_DATABASE_URL: postgresql://logsage_reader:logsage_reader@localhost:5433/logsage
+      REDIS_URL: ""
+      GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      OLLAMA_BASE_URL: http://localhost:1  # no Ollama in CI: fail fast instead of waiting
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: ${{ env.UV_VERSION }}
+          enable-cache: true
+      - run: uv sync --frozen --python ${{ env.PYTHON_VERSION }}
+      - name: Cache Hugging Face models
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-bge-small-bge-reranker-base-v1
+      - name: Read-only role
+        run: PGPASSWORD=logsage psql -h localhost -p 5433 -U logsage -d logsage -f scripts/db/init.sql
+      - name: Load the Loghub samples (parse, chunk, embed)
+        run: uv run python -m ingest.load
+      - name: Retrieval test (known error -> right chunk in top 5)
+        run: uv run pytest -q -m integration tests/integration/test_database.py -k known_error
+      # One answer-gate run uses ~65k judge tokens and Groq's free tier allows 200k a day, so pull requests get
+      # the retrieval gate (no LLM) and the full gate runs on main and on demand.
+      - name: Eval gate (10 questions)
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            echo "Pull request: retrieval gate only (the answer gate runs on main / workflow_dispatch)."
+            uv run python -m evals.run_evals gate --limit 10 --retrieval-only
+          elif [ -z "$GOOGLE_API_KEY" ] && [ -z "$GROQ_API_KEY" ]; then
+            echo "::error::Add GOOGLE_API_KEY and GROQ_API_KEY as repository secrets: the answer gate needs LLMs."
+            exit 1
+          else
+            uv run python -m evals.run_evals gate --limit 10
+          fi
+      - name: Upload eval report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-report
+          path: evals/results/

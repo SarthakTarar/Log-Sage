@@ -1,0 +1,49 @@
+# CD: after CI passes on main, redeploy the backend. Each target runs only if its secret is set:
+#   RENDER_DEPLOY_HOOK_URL   Render dashboard -> your service -> Settings -> Deploy Hook
+#   HF_TOKEN + HF_SPACE      Hugging Face write token + "<user>/<space>" of a Docker Space
+# (The frontend deploys itself: Vercel rebuilds on every push to main once the repo is connected.)
+name: Deploy
+
+on:
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+    branches: [main]
+
+jobs:
+  deploy:
+    if: ${{ github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    env:
+      RENDER_DEPLOY_HOOK_URL: ${{ secrets.RENDER_DEPLOY_HOOK_URL }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      HF_SPACE: ${{ secrets.HF_SPACE }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha }}
+          fetch-depth: 0
+      - name: Trigger Render deploy
+        if: ${{ env.RENDER_DEPLOY_HOOK_URL != '' }}
+        run: curl -fsS -X POST "$RENDER_DEPLOY_HOOK_URL"
+      - name: Push to Hugging Face Space
+        if: ${{ env.HF_TOKEN != '' && env.HF_SPACE != '' }}
+        run: |
+          git config user.name "deploy-bot"
+          git config user.email "deploy-bot@users.noreply.github.com"
+          # A Space reads its config from the README header; write one just for the Space copy.
+          {
+            echo "---"
+            echo "title: LogSage API"
+            echo "sdk: docker"
+            echo "app_port: 8000"
+            echo "pinned: false"
+            echo "---"
+            echo ""
+            echo "LogSage backend. Source code and docs live in the GitHub repository."
+          } > README.md
+          git commit -am "Hugging Face Space config"
+          git push --force "https://user:${HF_TOKEN}@huggingface.co/spaces/${HF_SPACE}" HEAD:main
+      - name: Nothing configured
+        if: ${{ env.RENDER_DEPLOY_HOOK_URL == '' && (env.HF_TOKEN == '' || env.HF_SPACE == '') }}
+        run: echo "::notice::No deploy secrets set; skipping deploy."
